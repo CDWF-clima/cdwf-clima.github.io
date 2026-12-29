@@ -307,9 +307,12 @@ section { padding: 5rem 1.5rem; }
   gap: 1.5rem; margin-top: 2.5rem;
 }
 .content-card {
+  --accent: var(--green);
+  --accent-tint: var(--green-light);
   background: var(--white);
   border: 1px solid rgba(0,128,71,.2);
-  border-radius: .75rem; padding: 1.75rem;
+  border-top: 4px solid var(--accent);
+  border-radius: .6rem .6rem .75rem .75rem; padding: 1.75rem;
   transition: transform .25s, box-shadow .25s, border-color .25s;
 }
 .content-card:hover {
@@ -325,8 +328,12 @@ section { padding: 5rem 1.5rem; }
   font-size: .9rem; line-height: 1.7; color: var(--text-mid); font-weight: 300;
 }
 .content-card .card-tag {
-  font-size: .65rem; letter-spacing: .2em; text-transform: uppercase;
-  color: var(--gold); margin-bottom: .6rem; display: block;
+  font-size: .68rem; letter-spacing: .14em; text-transform: uppercase;
+  font-weight: 600;
+  color: var(--accent);
+  background: var(--accent-tint);
+  margin-bottom: .9rem; display: inline-block;
+  padding: .3rem .75rem; border-radius: 1rem;
 }
 .content-card .project-meta {
   font-size: .85rem; line-height: 1.7; color: var(--text-mid); font-weight: 300;
@@ -340,13 +347,47 @@ section { padding: 5rem 1.5rem; }
 }
 .content-card .project-meta a:hover { color: var(--green-dark); }
 
-/* Status-colored tags: Ongoing / Upcoming / Finished */
-.content-card[data-status="ongoing"] .card-tag { color: var(--green); }
-.content-card[data-status="upcoming"] .card-tag { color: var(--gold); }
-.content-card[data-status="finished"] .card-tag { color: var(--text-mid); }
-.content-card[data-status="finished"] { opacity: .8; }
-.content-card[data-status="collaboration"] .card-tag { color: var(--green-dark); }
-.content-card[data-status="collaboration"] { border-color: rgba(0,92,51,.3); }
+/* Accent palette — cycle data-accent="1" through "4" on any card for visual variety */
+.content-card[data-accent="1"] { --accent: #0d9488; --accent-tint: #e2f5f3; }
+.content-card[data-accent="2"] { --accent: #2563eb; --accent-tint: #e8f0fe; }
+.content-card[data-accent="3"] { --accent: #be185d; --accent-tint: #fbe7ef; }
+.content-card[data-accent="4"] { --accent: #7c3aed; --accent-tint: #efe8fd; }
+
+/* Status-driven defaults (used when no data-accent is set) */
+.content-card[data-status="upcoming"] { --accent: var(--gold); --accent-tint: #fdf1d9; }
+.content-card[data-status="finished"] { --accent: var(--text-mid); --accent-tint: #eceeec; opacity: .82; }
+
+/* Collaboration card */
+.content-card.collaboration-card {
+  --accent: var(--green-dark); --accent-tint: var(--green-light);
+  border-color: rgba(0,92,51,.3);
+}
+
+/* Intern Projects (main) vs Collaborations (aside), split by a vertical divider */
+.subsection-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.3rem; color: var(--green-dark); margin-bottom: 0;
+}
+.projects-layout {
+  display: grid;
+  grid-template-columns: 1fr 1px 300px;
+  gap: 2.5rem;
+  align-items: start;
+  margin-top: 1rem;
+}
+.projects-main .card-grid,
+.projects-aside .card-grid { margin-top: 1.5rem; }
+.projects-divider {
+  background: rgba(0,128,71,.25);
+  align-self: stretch;
+  min-height: 100%;
+}
+.projects-aside .collab-grid { grid-template-columns: 1fr; }
+
+@media (max-width: 900px) {
+  .projects-layout { grid-template-columns: 1fr; gap: 0; }
+  .projects-divider { width: 100%; height: 1px; margin: 2.5rem 0; }
+}
 
 /* Section divider between active and finished projects */
 .section-divider {
