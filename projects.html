@@ -53,15 +53,11 @@
     <!--
       HOW TO MOVE A CARD:
       Change data-status to "ongoing", "upcoming" or "finished" AND update the
-      visible <span class="card-tag"> text to match. The script at the bottom
-      of this page re-sorts the cards automatically — ongoing first, upcoming
-      next, and finished cards are moved down into the Finished grid below.
-      No need to cut/paste or reorder the HTML by hand.
-
-      HOW TO GIVE A CARD A NEW ACCENT COLOR:
-      Add / change data-accent="1" through data-accent="4" on a card to pick
-      one of four accent colors (teal, blue, rose, violet). Leave it off for
-      the default brand green/gold.
+      visible <span class="card-tag"> text to match (both must change together —
+      the sorting script reads data-status, not the tag text). On the next page
+      load the card re-sorts itself automatically: ongoing first, upcoming next,
+      and finished cards move down into the Finished grid below. No need to
+      cut/paste or manually reorder the HTML.
     -->
     <div class="projects-layout">
 
@@ -70,7 +66,7 @@
         <h2 class="subsection-title">Intern Projects</h2>
         <div class="card-grid" id="activeGrid">
 
-          <div class="content-card" data-status="ongoing" data-accent="1">
+          <div class="content-card" data-status="ongoing">
             <span class="card-tag">Ongoing</span>
             <h3>Understanding NEI Climate Research status</h3>
             <p class="project-meta">
@@ -79,7 +75,7 @@
             </p>
           </div>
 
-          <div class="content-card" data-status="ongoing" data-accent="1">
+          <div class="content-card" data-status="finished">
             <span class="card-tag">Finished</span>
             <h3>Test Project</h3>
             <p class="project-meta">
@@ -88,7 +84,7 @@
             </p>
           </div>
 
-          <div class="content-card" data-status="ongoing" data-accent="2">
+          <div class="content-card" data-status="ongoing">
             <span class="card-tag">Ongoing</span>
             <h3>Rainfall Variability in the Indian Monsoon</h3>
             <p class="project-meta">
@@ -98,7 +94,7 @@
             </p>
           </div>
 
-          <div class="content-card" data-status="ongoing" data-accent="3">
+          <div class="content-card" data-status="ongoing">
             <span class="card-tag">Ongoing</span>
             <h3>Machine Learning Applications in Climate Prediction</h3>
             <p class="project-meta">
@@ -115,7 +111,7 @@
             </p> -->
           </div>
 
-          <div class="content-card" data-status="ongoing" data-accent="4">
+          <div class="content-card" data-status="ongoing">
             <span class="card-tag">Ongoing</span>
             <h3>Study of diurnal cycle of rainfall</h3>
             <p class="project-meta">
@@ -129,7 +125,7 @@
           </div>
 
           <div class="content-card" data-status="upcoming">
-            <span class="card-tag">Upcoming</span>
+            <span class="card-tag"><span class="type-text">Upcoming</span></span>
             <h3>Study of pre-monsoon thunderstorms</h3>
             <p class="project-meta">
               <strong>Intern:</strong>---<br>
