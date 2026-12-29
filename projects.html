@@ -14,7 +14,7 @@
 <!-- NAV -->
 <nav>
   <a class="nav-brand" href="index.html">
-    <img src="https://raw.githubusercontent.com/CDWF-clima/cdwf-clima.github.io/main/CDWF_Logo_Colored.png" alt="CDWF Logo" />
+    <img src="https://raw.githubusercontent.com/CDWF-clima/cdwf-clima.github.io/main/CDWF.png" alt="CDWF Logo" />
     <span class="nav-brand-text">CDWF</span>
   </a>
 
@@ -49,6 +49,7 @@
       All projects are co-ordinated by Nabanita and co-mentored by Bidyut.
       - <i>Still working on this page.</i>
     </p>
+
     <!--
       HOW TO MOVE A CARD:
       Change data-status to "ongoing", "upcoming" or "finished" AND update the
@@ -56,67 +57,99 @@
       of this page re-sorts the cards automatically — ongoing first, upcoming
       next, and finished cards are moved down into the Finished grid below.
       No need to cut/paste or reorder the HTML by hand.
+
+      HOW TO GIVE A CARD A NEW ACCENT COLOR:
+      Add / change data-accent="1" through data-accent="4" on a card to pick
+      one of four accent colors (teal, blue, rose, violet). Leave it off for
+      the default brand green/gold.
     -->
-    <div class="card-grid" id="activeGrid">
+    <div class="projects-layout">
 
-      <div class="content-card" data-status="ongoing">
-        <span class="card-tag">Ongoing</span>
-        <h3>Understanding NEI Climate Research status</h3>
-        <p class="project-meta">
-          <strong>Lead:</strong> Dr. Nabanita Borah<br>
-          <strong>Co-Lead:</strong> Dr. Bidyut B Goswami
-        </p>
+      <!-- INTERN PROJECTS -->
+      <div class="projects-main">
+        <h2 class="subsection-title">Intern Projects</h2>
+        <div class="card-grid" id="activeGrid">
+
+          <div class="content-card" data-status="ongoing" data-accent="1">
+            <span class="card-tag">Ongoing</span>
+            <h3>Understanding NEI Climate Research status</h3>
+            <p class="project-meta">
+              <strong>Lead:</strong> Dr. Nabanita Borah<br>
+              <strong>Co-Lead:</strong> Dr. Bidyut B Goswami
+            </p>
+          </div>
+
+          <div class="content-card" data-status="ongoing" data-accent="2">
+            <span class="card-tag">Ongoing</span>
+            <h3>Rainfall Variability in the Indian Monsoon</h3>
+            <p class="project-meta">
+              <strong>Researcher:</strong> Nishanta Choudhury<br>
+              <strong>Mentor:</strong> Dr. Bidyut B Goswami<br>
+              <!-- <strong>Co-ordinator:</strong> Dr. Nabanita Borah -->
+            </p>
+          </div>
+
+          <div class="content-card" data-status="ongoing" data-accent="3">
+            <span class="card-tag">Ongoing</span>
+            <h3>Machine Learning Applications in Climate Prediction</h3>
+            <p class="project-meta">
+              <strong>Intern:</strong> Hiyamani Deka<br>
+              <strong>Intern:</strong> Raj Kishore Sarma<br>
+              <strong>Mentor:</strong> <a href="https://www.linkedin.com/in/bedartha-goswami/" target="_blank" rel="noopener">Dr. Bedartha Goswami</a><br>
+              <strong>Co-mentor:</strong> Dr. Bidyut B Goswami<br>
+              <!-- <strong>Co-ordinator:</strong> Dr. Nabanita Borah  -->
+            </p>
+            <!-- <p class="project-desc">
+               <em>Machine Learning Internship Program (Workshop Excellence Award)</em><br>
+                Participants of the Machine Learning Workshop completed a series of assignments, which were evaluated by the workshop facilitator and the conveners. Based on their overall performance,
+              the top two participants were selected for this online internship offered by the facilitator in association with CDWF and Anaajoree.
+            </p> -->
+          </div>
+
+          <div class="content-card" data-status="ongoing" data-accent="4">
+            <span class="card-tag">Ongoing</span>
+            <h3>Study of diurnal cycle of rainfall</h3>
+            <p class="project-meta">
+              <strong>Intern:</strong> Hiyamani Deka<br>
+              <strong>Intern:</strong> Nishanta Choudhury<br>
+              <strong>Mentor:</strong> <a href="https://www.linkedin.com/in/gayatry-kalita-ph-d-a0257536/" target="_blank" rel="noopener">Dr. Gayatry Kalita</a><br>
+              <strong>Mentor:</strong> <a href="https://scholar.google.com/citations?user=k1uMZOEAAAAJ&hl=en" target="_blank" rel="noopener">Dr. Diganta kumar Sarma</a><br>
+              <strong>Co-mentor:</strong> Dr. Bidyut B Goswami<br>
+              <!-- <strong>Co-ordinator:</strong> Dr. Nabanita Borah -->
+            </p>
+          </div>
+
+          <div class="content-card" data-status="upcoming">
+            <span class="card-tag">Upcoming</span>
+            <h3>Study of pre-monsoon thunderstorms</h3>
+            <p class="project-meta">
+              <strong>Intern:</strong>---<br>
+              <strong>Mentor:</strong> <a href="https://srituparna.github.io/" target="_blank" rel="noopener">Dr. Rituparna Sarkar</a><br>
+              <strong>Co-mentor:</strong> Dr. Bidyut B Goswami<br>
+              <!-- <strong>Co-ordinator:</strong> Dr. Nabanita Borah -->
+            </p>
+          </div>
+
+        </div>
       </div>
 
-      <div class="content-card" data-status="ongoing">
-        <span class="card-tag">Ongoing</span>
-        <h3>Rainfall Variability in the Indian Monsoon</h3>
-        <p class="project-meta">
-          <strong>Researcher:</strong> Nishanta Choudhury<br>
-          <strong>Mentor:</strong> Dr. Bidyut B Goswami<br>
-          <!-- <strong>Co-ordinator:</strong> Dr. Nabanita Borah -->
-        </p>
-      </div>
+      <!-- VERTICAL DIVIDER -->
+      <div class="projects-divider" aria-hidden="true"></div>
 
-      <div class="content-card" data-status="ongoing">
-        <span class="card-tag">Ongoing</span>
-        <h3>Machine Learning Applications in Climate Prediction</h3>
-        <p class="project-meta">
-          <strong>Intern:</strong> Hiyamani Deka<br>
-          <strong>Intern:</strong> Raj Kishore Sarma<br>
-          <strong>Mentor:</strong> <a href="https://www.linkedin.com/in/bedartha-goswami/" target="_blank" rel="noopener">Dr. Bedartha Goswami</a><br>
-          <strong>Co-mentor:</strong> Dr. Bidyut B Goswami<br>
-          <!-- <strong>Co-ordinator:</strong> Dr. Nabanita Borah  -->
-        </p>
-        <!-- <p class="project-desc">
-           <em>Machine Learning Internship Program (Workshop Excellence Award)</em><br>
-            Participants of the Machine Learning Workshop completed a series of assignments, which were evaluated by the workshop facilitator and the conveners. Based on their overall performance, 
-          the top two participants were selected for this online internship offered by the facilitator in association with CDWF and Anaajoree.
-        </p> -->
-      </div>
-
-      <div class="content-card" data-status="ongoing">
-        <span class="card-tag">Ongoing</span>
-        <h3>Study of diurnal cycle of rainfall</h3>
-        <p class="project-meta">
-          <strong>Intern:</strong> Hiyamani Deka<br>
-          <strong>Intern:</strong> Nishanta Choudhury<br>
-          <strong>Mentor:</strong> <a href="https://www.linkedin.com/in/gayatry-kalita-ph-d-a0257536/" target="_blank" rel="noopener">Dr. Gayatry Kalita</a><br>
-          <strong>Mentor:</strong> <a href="https://scholar.google.com/citations?user=k1uMZOEAAAAJ&hl=en" target="_blank" rel="noopener">Dr. Diganta kumar Sarma</a><br>
-          <strong>Co-mentor:</strong> Dr. Bidyut B Goswami<br>
-          <!-- <strong>Co-ordinator:</strong> Dr. Nabanita Borah -->
-        </p>
-      </div>
-
-      <div class="content-card" data-status="upcoming">
-        <span class="card-tag">Upcoming</span>
-        <h3>Study of pre-monsoon thunderstorms</h3>
-        <p class="project-meta">
-          <strong>Intern:</strong>---<br>
-          <strong>Mentor:</strong> <a href="https://srituparna.github.io/" target="_blank" rel="noopener">Dr. Rituparna Sarkar</a><br>
-          <strong>Co-mentor:</strong> Dr. Bidyut B Goswami<br>
-          <!-- <strong>Co-ordinator:</strong> Dr. Nabanita Borah -->
-        </p>
+      <!-- COLLABORATIONS -->
+      <div class="projects-aside">
+        <h2 class="subsection-title">Collaborations</h2>
+        <div class="card-grid collab-grid">
+          <div class="content-card collaboration-card">
+            <span class="card-tag card-tag-collab">Collaboration</span>
+            <h3>Next Step after Your PhD</h3>
+            <p class="project-meta">
+              A joint initiative with
+              <a href="https://postdoc-potential.github.io/" target="_blank" rel="noopener">Postdoc Potential</a>,
+              supporting researchers navigating the transition beyond the PhD.
+            </p>
+          </div>
+        </div>
       </div>
 
     </div>
@@ -130,25 +163,6 @@
   <div class="container">
     <div class="card-grid" id="finishedGrid">
       <!-- Cards marked data-status="finished" are moved here automatically -->
-    </div>
-  </div>
-
-  <!-- SECTION DIVIDER -->
-  <div class="section-divider">
-     <span><b>Collaborations</b></span>
-  </div>
-
-  <div class="container">
-    <div class="card-grid" id="collaborationsGrid">
-
-      <div class="content-card" data-status="collaboration">
-        <span class="card-tag">Collaboration</span>
-        <h3>Next Step after Your PhD</h3>
-        <p class="project-meta">
-          <strong>Collaboration:</strong> <a href="https://postdoc-potential.github.io/" target="_blank" rel="noopener">https://postdoc-potential.github.io</a><br>
-        </p>
-      </div>
-
     </div>
   </div>
 </section>
@@ -190,6 +204,7 @@
 
   // Auto-sort project cards by status: ongoing → upcoming, finished → moved down.
   // To move a card, just change its data-status attribute (and the visible tag text) — no manual reordering needed.
+  // Note: the Collaborations card lives in its own grid and is not part of this sorting.
   (function sortProjectCards() {
     const activeGrid = document.getElementById('activeGrid');
     const finishedGrid = document.getElementById('finishedGrid');
