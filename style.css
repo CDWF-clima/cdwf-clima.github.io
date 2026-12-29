@@ -345,6 +345,8 @@ section { padding: 5rem 1.5rem; }
 .content-card[data-status="upcoming"] .card-tag { color: var(--gold); }
 .content-card[data-status="finished"] .card-tag { color: var(--text-mid); }
 .content-card[data-status="finished"] { opacity: .8; }
+.content-card[data-status="collaboration"] .card-tag { color: var(--green-dark); }
+.content-card[data-status="collaboration"] { border-color: rgba(0,92,51,.3); }
 
 /* Section divider between active and finished projects */
 .section-divider {
