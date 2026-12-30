@@ -726,3 +726,14 @@ footer a:hover { color: var(--gold); }
   #projects .projects-layout { grid-template-columns: 1fr; gap: 0; }
   #projects .projects-divider { height: 1px; margin: 2.5rem 0; }
 }
+
+/* ── YEAR HEADINGS ── */
+#projects .year-heading {
+  display: flex; align-items: center; gap: 1.5rem; margin-top: 3.5rem;
+  font-family: 'Playfair Display', serif;
+  font-size: 2.8rem; color: var(--green-dark);
+}
+#projects .year-heading::after {
+  content: ''; flex: 1; height: 2px; background: rgba(0,128,71,.25);
+}
+#projects .year-heading + .projects-layout { margin-top: 1rem; }
