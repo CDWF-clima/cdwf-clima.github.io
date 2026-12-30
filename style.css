@@ -24,25 +24,35 @@ body {
 
 /* ── NAV ── */
 nav {
-  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  position: fixed; top: 0; left: 0; right: 0;
+  z-index: 1000;              /* above all page content */
+  height: 68px;               /* matches the mobile menu's top: 68px */
   display: flex; justify-content: space-between; align-items: center;
-  padding: -0.50rem 2.5rem;
+  padding: 0 2.5rem;
   background: rgba(0,61,34,.93);
   backdrop-filter: blur(14px);
   border-bottom: 1px solid rgba(0,128,71,.3);
 }
 
 .nav-brand {
-  display: flex; align-items: center; gap: .7rem;
+  display: flex; align-items: flex-start; gap: .8rem;
+  align-self: flex-start;
   text-decoration: none;
+  position: relative; z-index: 5;
 }
+/* Hanging badge, so the overflow looks deliberate */
 .nav-brand img {
-  height: 65px; width: auto;
-  filter: brightness(0) invert(1);
+  height: 108px; width: auto; flex-shrink: 0;
+  padding: 8px 10px;
+  background: var(--cream);
+  border-bottom: 4px solid var(--gold);
+  border-radius: 0 0 1rem 1rem;
+  box-shadow: 0 8px 24px rgba(0,0,0,.35);
 }
 .nav-brand-text {
   font-family: 'Playfair Display', serif;
   font-size: 1.2rem; font-weight: 700; color: var(--leaf); letter-spacing: .06em;
+  line-height: 68px;
 }
 
 .nav-links { display: flex; gap: 2rem; list-style: none; }
@@ -60,7 +70,7 @@ header {
   min-height: 100vh;
   display: flex; flex-direction: column;
   justify-content: center; align-items: center;
-  text-align: center; padding: 2rem;
+  text-align: center; padding: 7rem 2rem 2rem;  /* top space clears the logo badge */
   overflow: hidden;
 }
 
@@ -355,25 +365,18 @@ section { padding: 5rem 1.5rem; }
 }
 .content-card .project-meta a:hover { color: var(--green-dark); }
 
-/* Typewriter effect for the "Upcoming" tag text specifically */
+/* Typewriter reveal for the "Upcoming" tag, with no cursor */
 .content-card[data-status="upcoming"] .card-tag .type-text {
   display: inline-block;
-  overflow: hidden;
   white-space: nowrap;
-  vertical-align: bottom;
-  width: 0;
-  border-right: 2px solid currentColor;
-  animation:
-    typewriter 1.1s steps(8, end) 1 .15s forwards,
-    caret-blink .75s step-end infinite;
+  animation: typewriter 1.1s steps(8, end) .15s both;
 }
 @keyframes typewriter {
-  from { width: 0; }
-  to   { width: 8ch; }
+  from { clip-path: inset(0 100% 0 0); }
+  to   { clip-path: inset(0 0 0 0); }
 }
-@keyframes caret-blink {
-  0%, 100% { border-color: currentColor; }
-  50%      { border-color: transparent; }
+@media (prefers-reduced-motion: reduce) {
+  .content-card[data-status="upcoming"] .card-tag .type-text { animation: none; }
 }
 
 /* Collaboration card — same pale pill treatment as Ongoing */
@@ -439,9 +442,12 @@ section { padding: 5rem 1.5rem; }
 .nav-toggle.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
 
 @media (max-width: 760px) {
+  nav { padding: 0 1rem; }
+  .nav-brand img { height: 84px; }
   .nav-toggle { display: flex; }
   .nav-links {
     position: fixed; top: 68px; left: 0; right: 0;
+    z-index: 10;              /* open menu covers the logo so "Home" stays usable */
     flex-direction: column; gap: 0;
     background: rgba(0,61,34,.97);
     backdrop-filter: blur(14px);
