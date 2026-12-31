@@ -737,3 +737,24 @@ footer a:hover { color: var(--gold); }
   content: ''; flex: 1; height: 2px; background: rgba(0,128,71,.25);
 }
 #projects .year-heading + .projects-layout { margin-top: 1rem; }
+
+/* ── WORK AREAS ── */
+#projects .areas-heading { font-size: 2rem; color: var(--text); margin-bottom: 1.25rem; }
+#projects .area-buttons { display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 2.5rem; }
+#projects .area-buttons a {
+  background: var(--green-dark); color: var(--white); text-decoration: none;
+  padding: .7rem 1.6rem; border-radius: 2rem; font-size: .95rem; font-weight: 500;
+}
+#projects .area-buttons a:hover { background: var(--green); }
+#projects .work-area { margin-top: 3.5rem; scroll-margin-top: 100px; }
+#projects .area-title {
+  font-family: 'Playfair Display', serif; font-size: 1.8rem; color: var(--green-dark);
+}
+#projects .year-row { display: flex; gap: 1.25rem; margin-top: 1.5rem; }
+#projects .year-label {
+  writing-mode: vertical-rl; transform: rotate(180deg); text-align: center;
+  font-family: 'Playfair Display', serif; font-size: 1.8rem; color: var(--green-dark);
+  border-left: 2px solid rgba(0,128,71,.25); padding-left: .5rem;
+}
+#projects .year-row .card-grid { flex: 1; min-width: 0; margin-top: 0; grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr)); }
+#projects .coming-soon { margin-top: 1rem; color: var(--text-mid); }
